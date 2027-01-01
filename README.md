@@ -36,22 +36,22 @@ Total: **11,362** lines of code across **81** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,328 · **Forks**: 38 · **Open issues**: 26 · **Contributors**: 12
+- **Stars**: 1,328 · **Forks**: 39 · **Open issues**: 26 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 22 · **Merged PRs**: 52 · **Open PRs**: 3 · **Closed issues**: 20 · **Open issues**: 6 · **Commits**: 82
+- **Releases**: 22 · **Merged PRs**: 52 · **Open PRs**: 4 · **Closed issues**: 20 · **Open issues**: 6 · **Commits**: 82
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 7 | 1 | 0 | 1 | 10 |
-| last60d | 2026-11-01 | 1 | 8 | 1 | 1 | 1 | 11 |
-| 90d | 2026-10-02 | 1 | 12 | 1 | 2 | 2 | 13 |
-| last180d | 2026-07-04 | 1 | 12 | 1 | 3 | 2 | 13 |
-| 360d | 2026-01-05 | 22 | 52 | 3 | 20 | 6 | 81 |
-| last720d | 2025-01-10 | 22 | 52 | 3 | 20 | 6 | 82 |
+| 30d | 2026-12-02 | 1 | 7 | 2 | 0 | 1 | 10 |
+| last60d | 2026-11-02 | 1 | 8 | 2 | 1 | 1 | 11 |
+| 90d | 2026-10-03 | 1 | 12 | 2 | 2 | 2 | 13 |
+| last180d | 2026-07-05 | 1 | 12 | 2 | 3 | 2 | 13 |
+| 360d | 2026-01-06 | 22 | 52 | 4 | 20 | 6 | 81 |
+| last720d | 2025-01-11 | 22 | 52 | 4 | 20 | 6 | 82 |
 
 ## Release assets
 
@@ -67,6 +67,14 @@ Total: **11,362** lines of code across **81** files in the top 5 languages.
 | [quien_windows_amd64.zip](https://github.com/retlehs/quien/releases/download/v0.13.0/quien_windows_amd64.zip) | 5.3 MiB | `native/win/x64` |
 | [quien_windows_arm64.zip](https://github.com/retlehs/quien/releases/download/v0.13.0/quien_windows_arm64.zip) | 4.7 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **9** distros on [repology.org](https://repology.org/project/quien). **6** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.13.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for quien lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `quien` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -76,4 +84,4 @@ Install metadata for quien lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:22:08Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:45:27Z._

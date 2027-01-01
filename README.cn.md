@@ -36,22 +36,22 @@ x install quien
 
 ## 流行度
 
-- **Star**: 1,328 · **Fork**: 38 · **开放 issue**: 26 · **贡献者**: 12
+- **Star**: 1,328 · **Fork**: 39 · **开放 issue**: 26 · **贡献者**: 12
 
 ## 累计统计
 
-- **发布数**: 22 · **已合并 PR**: 52 · **开放 PR**: 3 · **已关闭 issue**: 20 · **开放 issue**: 6 · **提交数**: 82
+- **发布数**: 22 · **已合并 PR**: 52 · **开放 PR**: 4 · **已关闭 issue**: 20 · **开放 issue**: 6 · **提交数**: 82
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 7 | 1 | 0 | 1 | 10 |
-| last60d | 2026-11-01 | 1 | 8 | 1 | 1 | 1 | 11 |
-| 90d | 2026-10-02 | 1 | 12 | 1 | 2 | 2 | 13 |
-| last180d | 2026-07-04 | 1 | 12 | 1 | 3 | 2 | 13 |
-| 360d | 2026-01-05 | 22 | 52 | 3 | 20 | 6 | 81 |
-| last720d | 2025-01-10 | 22 | 52 | 3 | 20 | 6 | 82 |
+| 30d | 2026-12-02 | 1 | 7 | 2 | 0 | 1 | 10 |
+| last60d | 2026-11-02 | 1 | 8 | 2 | 1 | 1 | 11 |
+| 90d | 2026-10-03 | 1 | 12 | 2 | 2 | 2 | 13 |
+| last180d | 2026-07-05 | 1 | 12 | 2 | 3 | 2 | 13 |
+| 360d | 2026-01-06 | 22 | 52 | 4 | 20 | 6 | 81 |
+| last720d | 2025-01-11 | 22 | 52 | 4 | 20 | 6 | 82 |
 
 ## Release 资产
 
@@ -67,6 +67,14 @@ x install quien
 | [quien_windows_amd64.zip](https://github.com/retlehs/quien/releases/download/v0.13.0/quien_windows_amd64.zip) | 5.3 MiB | `native/win/x64` |
 | [quien_windows_arm64.zip](https://github.com/retlehs/quien/releases/download/v0.13.0/quien_windows_arm64.zip) | 4.7 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/quien) 上共有 **9** 个发行版报告此项目。**6** 个 ✅ 已是最新上游版本，**1** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.13.0` | ✅ latest |
+
 ## 改进这些数据
 
 quien 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `quien` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -76,4 +84,4 @@ quien 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T07:22:09Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:45:28Z._
